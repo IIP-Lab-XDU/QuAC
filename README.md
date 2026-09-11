@@ -99,7 +99,7 @@ Q-ACON is a plug-and-play module that can be flexibly inserted into different ba
 
 The degradation procedure is formulated as:
 
-$$I_l = \left\{\left[(I_h \otimes k_\sigma)_{\downarrow r} + n_\delta\right]_{\mathrm{JPEG}_q}\right\}_{\uparrow r}$$
+$$I_l = \left\lbrace\left[(I_h \otimes k_\sigma)_{\downarrow r} + n_\delta\right]_{\mathrm{JPEG}_q}\right\rbrace_{\uparrow r}$$
 
 where $I_h$ undergoes Gaussian blurring with kernel $k_\sigma$, downsampling by factor $r$, random noise addition $n_\delta$, JPEG compression with quality $q$, and finally upsampling to the original size. Following CodeFormer, we construct **five degradation levels** (LQ1–LQ5) for task-specific datasets, with higher level indicating more severe degradation. We randomly choose the degradation parameters in separate intervals, as shown below:
 
