@@ -1,5 +1,4 @@
-# QuAC: Quality-adaptive Activation
-Quality-Adaptive Activation for Degraded Image Understanding
+# QuAC: Quality-Adaptive Activation for Degraded Image Understanding
 
 [![Paper](https://img.shields.io/badge/Paper-PDF-red)](https://arxiv.org/abs/XXXX.XXXXX)
 [![project](https://img.shields.io/badge/Project-QuAC-blue)](https://github.com/IIP-Lab-XDU/QuAC.git)
